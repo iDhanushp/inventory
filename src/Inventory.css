@@ -1,0 +1,54 @@
+/* Very simple styling (clean + minimal) */
+
+body {
+  margin: 0;
+  background: #fff;
+  color: #000;
+  font-family: Arial, sans-serif;
+}
+
+/* The component renders a top-level <div>; keep it centered and readable */
+body > #root > div {
+  max-width: 700px;
+  margin: 32px auto;
+  padding: 0 16px;
+}
+
+h1 {
+  font-size: 24px;
+  margin: 0 0 12px;
+}
+
+h2 {
+  font-size: 18px;
+  margin: 20px 0 10px;
+}
+
+input {
+  width: 100%;
+  max-width: 420px;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  padding: 8px 12px;
+  border: 1px solid #333;
+  background: #eee;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  max-width: 700px;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
